@@ -49,15 +49,11 @@
                                             <input type="email" name="email" class="form-control"
                                                 value="{{ $company->email }}">
                                         </div>
-                                        {{-- <div class="form-group col-md-6 col-12">
+                                        <div class="form-group col-md-6 col-12">
                                             <label>Telepon Perusahaan</label>
                                             <input type="tel" name="phone" class="form-control" value="{{ $company->phone }}">
-                                        </div> --}}
-                                        <div class="form-group col-md-6 col-12">
-                                            <label>Radius KM</label>
-                                            <input type="number" step="0.01" name="radius_km" class="form-control"
-                                                value="{{ $company->radius_km }}">
                                         </div>
+                                        
                                     </div>
                                     <div class="row">
                                         <div class="form-group col-md-6 col-12">
@@ -69,6 +65,11 @@
                                             <label>Longitude</label>
                                             <input type="text" name="longitude" class="form-control"
                                                 value="{{ $company->longitude }}">
+                                        </div>
+                                        <div class="form-group col-md-6 col-12">
+                                            <label>Radius KM</label>
+                                            <input type="number" step="0.01" name="radius_km" class="form-control"
+                                                value="{{ $company->radius_km }}">
                                         </div>
                                     </div>
                                     <div class="row">

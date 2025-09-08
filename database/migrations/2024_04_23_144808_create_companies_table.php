@@ -15,18 +15,13 @@ return new class extends Migration
             $table->id();
             $table->string('name');
             $table->string('email');
-            //address
             $table->string('address');
-            //latitude
+            $table->string('phone');
             $table->string('latitude');
-            //longitude
             $table->string('longitude');
-            //radius_km
             $table->string('radius_km');
-            //time_in (format: 08:00)
-            $table->string('time_in');
-            //time_out (format: 17:00)
-            $table->string('time_out');
+            $table->string('time_in'); //time_in (format: 08:00)
+            $table->string('time_out'); //time_out (format: 17:00)
 
             $table->timestamps();
         });

@@ -13,6 +13,7 @@ class Company extends Model
         'name',
         'email',
         'address',
+        'phone',
         'latitude',
         'longitude',
         'radius_km',

@@ -17,7 +17,7 @@ class PermissionFactory extends Factory
     public function definition(): array
     {
         return [
-            'user_id' => 10,
+            'user_id' => 1,
             'date_permission' => $this->faker->date(),
             'reason' => $this->faker->text(),
             'image' => $this->faker->imageUrl(),
